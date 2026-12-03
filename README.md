@@ -25,6 +25,7 @@ games/
 ```
 
 - `index.html` é o menu que leva a cada jogo.
+- `privacidade.html` contém a política de privacidade, acessível pelo rodapé da página inicial.
 - `games/flap-bird/` contém o Flap Bird, com fases, obstáculos e pontuação.
 - `games/space-invaders/` contém o Space Invaders, com ondas de inimigos, nave, barreiras e níveis.
 
